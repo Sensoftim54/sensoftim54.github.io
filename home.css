@@ -21,3 +21,14 @@
 .choices p{margin:10px 0 16px;line-height:1.55;color:#bdcdd6}
 .choices a{margin-top:auto;color:var(--mint);font-weight:650;text-underline-offset:4px}
 @media(max-width:840px){.choices>div{grid-template-columns:1fr}}
+
+.site-map{border-top:1px solid var(--line)}
+.site-map summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;list-style:none;padding:1rem 0;font-weight:600}
+.site-map summary::-webkit-details-marker{display:none}
+.site-map summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--mint)}
+.site-map[open] summary::after{content:"−"}
+.map-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.5rem;padding:.5rem 0 1.6rem}
+.map-columns strong{display:block;margin-bottom:.45rem;color:var(--mint)}
+.map-columns a{display:block;width:fit-content;padding:.4rem 0;color:var(--muted);font-size:.94rem;line-height:1.5;text-decoration:none}
+.site-map summary:hover,.map-columns a:hover,.map-columns a:focus-visible{color:var(--mint)}
+.map-columns a:hover{text-decoration:underline;text-underline-offset:.2em}

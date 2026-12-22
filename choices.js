@@ -64,4 +64,9 @@
     el.querySelector('p').textContent = strings[3+i*3];
     link.textContent = strings[4+i*3];
   });
+  const map = document.querySelector('.site-map');
+  if (map) {
+    map.querySelector('summary').textContent = ['Карта сайта','Site map','网站地图','Mapa do site'][lang];
+    map.querySelector('.map-downloads strong').textContent = ['Скачать','Downloads','下载','Downloads'][lang];
+  }
 })();
