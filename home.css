@@ -12,3 +12,12 @@
 .home .duos{margin-block:2.2rem}
 @media(max-width:860px){.home .routes{grid-template-columns:1fr;gap:0}.routes a{padding:14px 4px;border-bottom:0}.home .header-inner{flex-wrap:wrap;padding-block:12px;gap:8px}.home .nav{display:contents}.home .locale{order:3;width:100%;justify-content:space-between}.home .locale a{padding:5px 8px;font-size:14px}}
 @media(max-width:520px){.home .hero h1{font-size:clamp(2rem,8vw,2.6rem)}.home .locale a{font-size:13px;padding:5px 4px}.home .header-inner{min-height:0}}
+
+.choices{margin:0 0 34px;text-align:left}
+.choices h2{font-size:clamp(1.45rem,3vw,2rem);letter-spacing:-.03em;margin:0 0 22px}
+.choices>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
+.choices article{display:flex;flex-direction:column;padding:18px 0 0;border-top:2px solid #346d6b}
+.choices h3{font-size:1.23rem;color:#f4f7f7;margin:0}
+.choices p{margin:10px 0 16px;line-height:1.55;color:#bdcdd6}
+.choices a{margin-top:auto;color:var(--mint);font-weight:650;text-underline-offset:4px}
+@media(max-width:840px){.choices>div{grid-template-columns:1fr}}
